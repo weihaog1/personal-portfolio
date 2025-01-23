@@ -3,18 +3,38 @@
 /* Add Neue Montreal font */
 @font-face {
   font-family: 'Neue Montreal';
-  src: url('path-to-your-font/NeueMontreal-Regular.woff2') format('woff2'),
-       url('path-to-your-font/NeueMontreal-Regular.woff') format('woff');
+  src: url('./fonts/NeueMontreal-Regular.otf') format('opentype');
   font-weight: normal;
   font-style: normal;
 }
 
 @font-face {
   font-family: 'Neue Montreal';
-  src: url('path-to-your-font/NeueMontreal-Bold.woff2') format('woff2'),
-       url('path-to-your-font/NeueMontreal-Bold.woff') format('woff');
+  src: url('./fonts/NeueMontreal-Bold.otf') format('opentype');
   font-weight: bold;
   font-style: normal;
+}
+
+/* For other weights/styles */
+@font-face {
+  font-family: 'Neue Montreal';
+  src: url('./fonts/NeueMontreal-Light.otf') format('opentype');
+  font-weight: 300;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Neue Montreal';
+  src: url('./fonts/NeueMontreal-Medium.otf') format('opentype');
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Neue Montreal';
+  src: url('./fonts/NeueMontreal-Italic.otf') format('opentype');
+  font-weight: normal;
+  font-style: italic;
 }
 
 :root {
