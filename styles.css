@@ -474,14 +474,14 @@ section > div {
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
-    transition: all 0.8s cubic-bezier(0.25, 0.4, 0.45, 1.4);
+    transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
     border-radius: 8px;
     overflow: hidden;
     background-color: transparent;
 }
 
 .item:hover {
-    flex: 7;
+    flex: 3;
 }
 
 .item .photo-overlay {
@@ -522,19 +522,41 @@ section > div {
     background-image: url('./assets/images/photo5.jpg');
 }
 
+/* Mobile Photography Layout */
 @media (max-width: 768px) {
     .gallery-wrap {
-        flex-direction: column;
+        display: grid;
+        grid-template-columns: 1fr;
         height: auto;
+        gap: 1rem;
     }
 
     .item {
-        height: 300px;
+        height: 250px !important; /* Override any other height settings */
+        flex: none !important; /* Remove flex behavior */
+        transition: transform 0.3s ease !important; /* Simpler transition */
+        border-radius: 12px;
+        width: 100%;
     }
 
     .item:hover {
-        flex: 1;
-        transform: scale(1.02);
+        transform: scale(1.02) !important; /* Simple scale effect */
+        flex: none !important;
+    }
+
+    .photo-overlay {
+        opacity: 1 !important; /* Always show overlay on mobile */
+        transform: translateY(0) !important;
+        background: linear-gradient(to top, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0) 100%);
+        padding: 1rem !important;
+    }
+
+    .photo-overlay h3 {
+        font-size: 1.1rem;
+    }
+
+    .photo-overlay p {
+        font-size: 0.9rem;
     }
 }
 
