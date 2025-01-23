@@ -2,23 +2,227 @@
 <html lang="en">
 
 <!--
-WRITTEN BY: Your name here
-EMAIL: Your email here
+WRITTEN BY: Alan Guo
+EMAIL: weihaog1@uci.edu
 -->
 
 <head>
-  <meta charset="utf-8">
-  <meta name="author" content="Your name here">
-  <meta name="description" content="description of your page">
-   <!-- you would link to an external stylesheet here! -->
-   <!-- you would also link to Bootstrap here! -->
-  <title>title here</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alan Guo - Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/particles.js/2.0.0/particles.min.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body>
-  <p>
-    <a href="http://validator.w3.org/check?uri=referer">
-       W3C validator
-    </a>
-  </p>
+  <div class="header-content">
+      <a href="#" class="logo">AG®—24</a>
+      <button class="contact-button">CONTACT</button>
+  </div>
+
+  <section id="hero">
+      <div id="particles-js"></div>
+      <div class="container">
+          <h1>Digitcal Content Creator & <br>Student Developer</h1>
+          <p>Hi! I'm Alan Guo — developer by day, photographer by sunset. I'm passionate about crafting clean code at UC Irvine while pursuing my CS degree, and I have a special love for capturing life's moments through my lens. Whether I'm building a complex application or finding the perfect angle for a drone shot, I bring creativity and precision to everything I do. Let's create something amazing together!</p>
+      </div>
+  </section>
+
+  <section id="projects">
+      <div class="container">
+          <h2>Projects</h2>
+          <div class="project-grid">
+              <div class="project-card">
+                  <h3>Airport Management System</h3>
+                  <p>Python, SQL, PyQt, SQLite</p>
+                  <a href="#" class="btn">View Project</a>
+              </div>
+              <div class="project-card">
+                  <h3>Grin Language Interpreter</h3>
+                  <p>Python, OOP, Unit Testing</p>
+                  <a href="#" class="btn">View Project</a>
+              </div>
+              <div class="project-card">
+                  <h3>Message Propagation Simulator</h3>
+                  <p>Python, Event-Driven Programming</p>
+                  <a href="#" class="btn">View Project</a>
+              </div>
+          </div>
+      </div>
+  </section>
+
+  <section id="skills">
+      <div class="container">
+          <h2>Skills</h2>
+          <div class="skills-grid">
+              <div class="skill-card">
+                  <span class="skill-number">01</span>
+                  <h3>Languages</h3>
+                  <ul>
+                      <li>Python</li>
+                      <li>SQL</li>
+                      <li>HTML/CSS</li>
+                      <li>C++</li>
+                      <li>JavaScript</li>
+                      <li>R</li>
+                      <li>MIPS Assembly</li>
+                  </ul>
+              </div>
+              <div class="skill-card">
+                  <span class="skill-number">02</span>
+                  <h3>Technologies</h3>
+                  <ul>
+                      <li>Git</li>
+                      <li>PyQt</li>
+                      <li>SQLite</li>
+                      <li>Unit Testing</li>
+                      <li>Object-Oriented Programming</li>
+                  </ul>
+              </div>
+              <div class="skill-card">
+                  <span class="skill-number">03</span>
+                  <h3>Developer Tools</h3>
+                  <ul>
+                      <li>PyCharm</li>
+                      <li>VS Code</li>
+                      <li>GitHub</li>
+                      <li>Jupyter Notebook</li>
+                      <li>R Studio</li>
+                      <li>MySQL Workbench</li>
+                  </ul>
+              </div>
+          </div>
+      </div>
+  </section>
+
+  <section id="experience">
+      <div class="container">
+          <h2>Experience</h2>
+          <div class="timeline">
+              <div class="timeline-item">
+                  <div class="timeline-content">
+                      <h3>ICS Lab Learning Assistant</h3>
+                      <p>Donald Bren School of Information & Computer Sciences</p>
+                      <p>Sep. 2024 – Present</p>
+                  </div>
+              </div>
+              <div class="timeline-item">
+                  <div class="timeline-content">
+                      <h3>Shuttle Operator</h3>
+                      <p>ASUCI Anteater Express</p>
+                      <p>Nov. 2024 – Present</p>
+                  </div>
+              </div>
+              <div class="timeline-item">
+                  <div class="timeline-content">
+                      <h3>Host/Server</h3>
+                      <p>Dynasty Restaurant</p>
+                      <p>Oct. 2023 – Jun. 2024</p>
+                  </div>
+              </div>
+          </div>
+      </div>
+  </section>
+
+  <section id="photography">
+      <div class="container">
+          <h2>Some of my favorite photos</h2>
+          <div class="gallery-wrap">
+              <div class="item item-1">
+                  <div class="photo-overlay">
+                      <h3>UCI Middle Earth Dome of Stars@UCI</h3>
+                      <p>7:00 PM, 9/27/2024</p>
+                  </div>
+              </div>
+              <div class="item item-2">
+                  <div class="photo-overlay">
+                      <h3>Santa Fe Dam Recreational Area</h3>
+                      <p>7:00 PM, 13/8/2021</p>
+                  </div>
+              </div>
+              <div class="item item-3">
+                  <div class="photo-overlay">
+                      <h3>Middle Earth Shadowfax@UCI</h3>
+                      <p>4:11 PM, 3/1/2024</p>
+                  </div>
+              </div>
+              <div class="item item-4">
+                  <div class="photo-overlay">
+                      <h3>Aldrich Park@UCI</h3>
+                      <p>2:47 PM, 4/15/2024</p>
+                  </div>
+              </div>
+              <div class="item item-5">
+                  <div class="photo-overlay">
+                      <h3>Brandywine Bridge@UCI</h3>
+                      <p>7:54 PM, 4/18/2024</p>
+                  </div>
+              </div>
+          </div>
+      </div>
+  </section>
+
+  <section id="social-connect">
+      <div class="container">
+          <h2>Interested in working with me? Or just want to chat?</h2>
+          <p class="connect-text">Feel free to add me!</p>
+          <div class="social-icons">
+              <a href="https://www.linkedin.com/in/alan-guo-77a01a295/" class="social-icon" target="_blank">
+                  <i class="fab fa-linkedin"></i>
+                  <span>LinkedIn</span>
+              </a>
+              <a href="https://www.instagram.com/mo0nirror/" class="social-icon" target="_blank">
+                  <i class="fab fa-instagram"></i>
+                  <span>Instagram</span>
+              </a>
+              <a href="#" class="social-icon" onclick="copyDiscordUsername(event)" target="_blank">
+                  <i class="fab fa-discord"></i>
+                  <span>Discord</span>
+              </a>
+          </div>
+      </div>
+  </section>
+
+  <footer>
+      <div class="container">
+          <p>&copy; 2025 Alan Guo. All rights reserved.</p>
+          <div class="social-links">
+              <a href="#" target="_blank">GitHub</a>
+              <a href="#" target="_blank">LinkedIn</a>
+          </div>
+      </div>
+  </footer>
+
+  <div id="contactModal" class="modal">
+      <div class="modal-content">
+          <span class="close-button">&times;</span>
+          <h2>Contact Me</h2>
+          <form action="https://api.web3forms.com/submit" method="POST">
+              <input type="hidden" name="access_key" value="28ce9fe6-8bd5-43c1-a29f-3a36a15c9f54">
+              
+              <div class="form-group">
+                  <label for="name">Name</label>
+                  <input type="text" id="name" name="name" required>
+              </div>
+              
+              <div class="form-group">
+                  <label for="email">Email</label>
+                  <input type="email" id="email" name="email" required>
+              </div>
+              
+              <div class="form-group">
+                  <label for="message">Message</label>
+                  <textarea id="message" name="message" required></textarea>
+              </div>
+
+              <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
+              
+              <button type="submit" class="submit-button">Send Message</button>
+          </form>
+      </div>
+  </div>
+
+  <script src="script.js"></script>
 </body>
 </html>
+
