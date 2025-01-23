@@ -725,12 +725,13 @@ section {
     padding: 1rem;
 }
 
-.social-icon i {
+.social-icon .fab {
     font-size: 2.5rem;
     margin-bottom: 0.5rem;
+    display: inline-block;
 }
 
-.social-icon span {
+.icon-label {
     font-size: 1rem;
 }
 
@@ -744,8 +745,20 @@ section {
         gap: 1rem;
     }
     
-    .social-icon i {
+    .social-icon .fab {
         font-size: 2rem;
     }
+}
+
+/* Hide the botcheck form group visually while keeping it accessible */
+.hidden-spam-check {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    border: 0;
 }
 

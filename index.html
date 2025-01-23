@@ -168,16 +168,16 @@ EMAIL: weihaog1@uci.edu
           <p class="connect-text">Feel free to add me!</p>
           <div class="social-icons">
               <a href="https://www.linkedin.com/in/alan-guo-77a01a295/" class="social-icon" target="_blank">
-                  <i class="fab fa-linkedin"></i>
-                  <span>LinkedIn</span>
+                  <span class="fab fa-linkedin" aria-hidden="true"></span>
+                  <span class="icon-label">LinkedIn</span>
               </a>
               <a href="https://www.instagram.com/mo0nirror/" class="social-icon" target="_blank">
-                  <i class="fab fa-instagram"></i>
-                  <span>Instagram</span>
+                  <span class="fab fa-instagram" aria-hidden="true"></span>
+                  <span class="icon-label">Instagram</span>
               </a>
               <a href="#" class="social-icon" onclick="copyDiscordUsername(event)" target="_blank">
-                  <i class="fab fa-discord"></i>
-                  <span>Discord</span>
+                  <span class="fab fa-discord" aria-hidden="true"></span>
+                  <span class="icon-label">Discord</span>
               </a>
           </div>
       </div>
@@ -215,7 +215,10 @@ EMAIL: weihaog1@uci.edu
                   <textarea id="message" name="message" required></textarea>
               </div>
 
-              <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
+              <div class="form-group" aria-hidden="true" style="display: none;">
+                  <label for="botcheck">Spam Prevention Check</label>
+                  <input type="checkbox" id="botcheck" name="botcheck" class="hidden">
+              </div>
               
               <button type="submit" class="submit-button">Send Message</button>
           </form>
