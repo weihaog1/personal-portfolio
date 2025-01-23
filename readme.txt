@@ -56,7 +56,7 @@ https://www.youtube.com/watch?v=G3e-cpL7ofc&pp=ygULSFRNTCBDU1MgSlM%3D
 https://www.youtube.com/watch?v=TG6XSFeOT3g
 https://www.youtube.com/watch?v=FazgJVnrVuI
 
-Particles.js documentation (https://vincentgarreau.com/particles.js/)
+Particles.js documentation (https://vincentgarreau.com/particles.js/, https://github.com/VincentGarreau/particles.js/)
 
 I also learned from this website:
 https://hyperskill.org/courses/5-frontend-developer?utm_source=homepage
